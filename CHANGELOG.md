@@ -16,4 +16,5 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Changed
 
+- The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Engine", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves cyclonedx-bom to 9.0.0, pre-commit to 4.7.0, ruff to 0.17.6, uv to 0.13.9, virtualenv to 21.14.13 and zizmor to 1.32.0; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5; CI installs uv 0.13.9, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
