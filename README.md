@@ -20,6 +20,7 @@ SC-NC-ENGINE — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-engine)](https://api.reuse.software/info/github.com/anulum/sc-nc-engine)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17633/badge)](https://www.bestpractices.dev/projects/17633)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985595.svg)](https://doi.org/10.5281/zenodo.24985595)
 
 SC-NC Engine is being built as the simulation engine split out of SC-NeuroCore: the execution plans that run catalogued models over time, the native Rust and accelerated lanes that run them, and the checkpoint state and trace summaries that make a run resumable and comparable. It imports only SC-NC Core and SC-NC Catalogue. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed execution engine, native-lane runner, checkpoint store or qualified record schema.
 
@@ -79,7 +80,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
