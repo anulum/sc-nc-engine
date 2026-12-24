@@ -982,7 +982,7 @@
         {
           "requirement": "rpds-py>=0.25.0",
           "selected_name": "rpds-py",
-          "selected_version": "2026.9.1"
+          "selected_version": "2026.12.2"
         },
         {
           "requirement": "fqdn; extra == 'format-nongpl'",
@@ -2882,7 +2882,7 @@
         {
           "requirement": "rpds-py>=0.7.0",
           "selected_name": "rpds-py",
-          "selected_version": "2026.9.1"
+          "selected_version": "2026.12.2"
         }
       ],
       "active_extras": [],
@@ -3175,25 +3175,25 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "rpds_py-2026.9.1.dist-info/METADATA",
-      "installed_metadata_sha256": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3",
+      "installed_metadata_path": "rpds_py-2026.12.2.dist-info/METADATA",
+      "installed_metadata_sha256": "29ef46dfadedf8778ac2ac9fb52f8034d37d42496be438d737e29dd6d82d18d0",
       "licence_classifiers": [],
       "licence_expression": "MIT",
       "licence_label": null,
       "name": "rpds-py",
       "purpose": "Required by the selected active development graph.",
       "requires_dist": [],
-      "requires_python": ">=3.11",
+      "requires_python": ">=3.12",
       "role": "transitive",
       "source_artifact": {
-        "bytes": 370794,
-        "filename": "rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "bytes": 370391,
+        "filename": "rpds_py-2026.12.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "7868b85224291c6cb6759f9b5adb9745f486d226f62b16a614dd5a2a5ab2b35b",
-        "url": "https://files.pythonhosted.org/packages/a0/36/76fab39973ee11e7f9f357c55138197bb01c86f6502cb76487e3b4f42db0/rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+        "sha256": "ab65e50ee17fdc6bffc64aaf4b5c904b1f0b022f9f823fdfe01929f8e6c2752c",
+        "url": "https://files.pythonhosted.org/packages/8c/44/b8418e71d6bffe76552139f1f5e82315f9bead4bdd42be4a2b77a1977589/rpds_py-2026.12.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "93808b9ff27aabe26d9a4f03b28422d1d05c3fb8716d88f3826e7ddf4b0b258b",
-      "version": "2026.9.1"
+      "source_metadata_observation_sha256": "e83064518f7f11f5cb5183e4ea15a06df244fdc9946ac0a4ca7f683d1c7713a1",
+      "version": "2026.12.2"
     },
     {
       "active_dependencies": [],
@@ -3752,7 +3752,7 @@
       "native-tool-provenance.json": "1cb7c82cc7b8ba548c4fb16fd1ab4ba7c08b5ff5547eab0a6a7bb0912fba5b3f",
       "pyproject.toml": "f3c714443a04037f0f70f9157f7179577efd988c6344943862b37470ca568bad",
       "requirements-dev.in": "2f0d7d34ca5781a1c508539c5cf83ae447a132d6f1985f62e8783e30082a59d8",
-      "requirements-dev.txt": "4674e6b8e8fd08efc17e26aa28246dc73a8c938f00222bcd220c8b43f6407a89",
+      "requirements-dev.txt": "56dc24a8021659436eadc872d64324bd5ac8bbca584db1ea1b86a7f725863b0b",
       "requirements-rejection.in": "ab03951549036d39048eefc41f3a6baa14893fd390d38a4acd85fc9ef92087cb",
       "requirements-rejection.txt": "f4bd5eb02dbd6d7c6523a4d368cecbd07eceddadadb1bf2045df31cc6a71693a",
       "workflow-provenance.json": "542f67297fb4db3b1824cd62c34eebef46feef961d9c17013001cefc4345d5c9"
@@ -3804,7 +3804,7 @@
       "attrs-26.1.0.dist-info/METADATA": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
       "python_dateutil-4.0.0.dist-info/METADATA": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
       "python_debian-1.1.1.dist-info/METADATA": "8a3a10b888a7b64b0afe3997d56ac9d018d1c210e938d973db4152700ed32fab",
-      "rpds_py-2026.9.1.dist-info/METADATA": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3",
+      "rpds_py-2026.12.2.dist-info/METADATA": "29ef46dfadedf8778ac2ac9fb52f8034d37d42496be438d737e29dd6d82d18d0",
       "filelock-4.7.0.dist-info/METADATA": "a8416d1474eaa52640d6972ffddee54f4963c03ab5f1593894b426b4f3165985",
       "mdurl-0.1.2.dist-info/METADATA": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d",
       "tomli-2.5.0.dist-info/METADATA": "0d7d3b46cb99dac60216978cebca446f9ec3a21fd3e1f9650086a2e373654e27",

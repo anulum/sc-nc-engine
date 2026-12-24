@@ -27,6 +27,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 - The open Dependabot updates are adopted: the development lock moves uv to 0.13.13; CI installs uv 0.13.13, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - `codemeta.json` describes the repository in the CodeMeta vocabulary: name, version, DOI, licence, author, repository and keywords, read from `CITATION.cff`, `.zenodo.json` and `repository-domain.json`. A test fails when the files disagree, and the repository policy requires the file and its licence sidecar.
 - The documentation workflow publishes the validated documentation on GitHub Pages. Its validation job keeps read-only permissions and uploads the site it built; a new `pages` job, run only for a push to `main`, deploys that site with the pinned `actions/deploy-pages` and is the only job that holds `pages: write` and `id-token: write`. The workflow policy admits exactly that job and that upload, and refuses any other permission, environment, trigger, runner, action pin or input; `workflow-provenance.json` records both actions.
+- The dependency chain is up to date: the development lock moves rpds-py to 2026.12.2. The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Security
 
