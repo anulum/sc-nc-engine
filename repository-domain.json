@@ -18,11 +18,5 @@
     "design_baseline": "3.13",
     "development_lock_sha256": "1f491e179a01df3ffb0d65fd001a9acff2cac5a3c9d3fe81ae62303bf9700dd4",
     "supported_range": ">=3.13.18,<3.14"
-  },
-  "validation_profile": {
-    "id": "gotm.enterprise-repository-tier0.local-scaffold",
-    "profile_sha256": "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c",
-    "revision": "2026-10-04",
-    "standard_sha256": "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
   }
 }
