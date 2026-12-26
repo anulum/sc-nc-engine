@@ -31,6 +31,7 @@ SC-NC Engine is part of the **SC Neuromorphic Computing Systems** group (SC-NEUR
 </p>
 
 **What does not exist yet:**
+
 - any code moved from SC-NeuroCore;
 - a registered runtime record schema;
 - an installed execution engine, native-lane runner or checkpoint store.
@@ -54,12 +55,14 @@ SC-NC Engine is part of the **SC Neuromorphic Computing Systems** group (SC-NEUR
 **Code planned to move here from SC-NeuroCore,** package by package, when SC-NeuroCore's split import gate allows it: `accel`, `_native`, `layers`, `network`, `event_driven`, `recorders`, `solvers` (apart from the integrators, which move to SC-NC Core), `spike_ode`, `serve` and the Rust engine and its Python bridge.
 
 **Explicit non-claims and operating boundaries:**
+
 - It contains no model definitions, no compiler and no trainer; it runs catalogued models.
 - A native lane's speed is not claimed; only its result parity with the reference lane is checked.
 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -80,6 +83,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
@@ -113,6 +117,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

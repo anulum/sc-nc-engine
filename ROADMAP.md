@@ -13,6 +13,7 @@ SC-NC-ENGINE — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ SC-NC-ENGINE — repository foundation
 3. **Lane parity:** every native and accelerated lane gives the reference lane's results, bit for bit where the format is exact and within a declared tolerance otherwise.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - public activation and release;
 - any claim beyond the records this repository qualifies.
 

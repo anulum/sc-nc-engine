@@ -14,6 +14,12 @@ SC-NC-ENGINE — repository foundation
 
 Repository foundation and validation tooling are being prepared. There is no released package, execution engine, native-lane runner, checkpoint store, registered record format or hosted service.
 
+### Added
+
+- The dependency audits also run osv-scanner 2.8.1 on the locks, against the OSV database.
+- The commit hooks check the house style of the prose with Vale 3.33.1: British forms, and no praise in place of a measured fact. It fails when a rule cannot run.
+- The commit hooks check British spelling (typos), Markdown (rumdl), YAML (yamllint), the layout of TOML files (taplo) and the form of the commit subject (conventional-pre-commit). The present texts follow these checks.
+
 ### Changed
 
 - The development interpreter moves from CPython 3.13.16 to 3.13.18, and the supported range starts there. The interpreter that the tests must see refused moves from 3.12.14 to 3.12.16.
@@ -29,6 +35,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 - The documentation workflow publishes the validated documentation on GitHub Pages. Its validation job keeps read-only permissions and uploads the site it built; a new `pages` job, run only for a push to `main`, deploys that site with the pinned `actions/deploy-pages` and is the only job that holds `pages: write` and `id-token: write`. The workflow policy admits exactly that job and that upload, and refuses any other permission, environment, trigger, runner, action pin or input; `workflow-provenance.json` records both actions.
 - The dependency chain is up to date: the development lock moves rpds-py to 2026.12.2. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves markdown to 3.11.5. The dependency receipt records what moved, and every pinned digest follows the changed files.
+- The dependency chain is up to date: the development lock adds conventional-pre-commit 4.5.0, rumdl 0.4.4, taplo 0.9.3, typos 1.53.0 and yamllint 1.38.0. The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Security
 
