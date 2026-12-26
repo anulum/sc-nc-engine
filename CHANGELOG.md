@@ -16,12 +16,18 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Added
 
+- Every workflow job starts with Harden-Runner 2.24.1, which records the job's outbound connections.
+- Pull requests get a dependency review that fails at an advisory of any severity.
+- Semgrep 1.190.0 holds the Python code to local rules (`make semgrep`).
+- A weekly workflow checks the external links of the documentation with lychee 0.24.2 (`make link-check`).
+- A commit hook inspects shell scripts with ShellCheck.
 - The dependency audits also run osv-scanner 2.8.1 on the locks, against the OSV database.
 - The commit hooks check the house style of the prose with Vale 3.33.1: British forms, and no praise in place of a measured fact. It fails when a rule cannot run.
 - The commit hooks check British spelling (typos), Markdown (rumdl), YAML (yamllint), the layout of TOML files (taplo) and the form of the commit subject (conventional-pre-commit). The present texts follow these checks.
 
 ### Changed
 
+- The README, PRACTICES.md and COMPLIANCE.md state that the author reviews every change; they no longer promise an independent reader.
 - The development interpreter moves from CPython 3.13.16 to 3.13.18, and the supported range starts there. The interpreter that the tests must see refused moves from 3.12.14 to 3.12.16.
 - The Scorecard analysis uses the action's image 2.6.0 instead of 2.5.0, with Scorecard 5.7.0.
 - The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Engine", so it names the group the repository belongs to; only the title changes.
@@ -36,6 +42,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 - The dependency chain is up to date: the development lock moves rpds-py to 2026.12.2. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves markdown to 3.11.5. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock adds conventional-pre-commit 4.5.0, rumdl 0.4.4, taplo 0.9.3, typos 1.53.0 and yamllint 1.38.0. The dependency receipt records what moved, and every pinned digest follows the changed files.
+- The dependency chain is up to date: the development lock adds shellcheck-py 0.12.0.1. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 
 ### Security
 
